@@ -20,7 +20,7 @@
   addEventListener('resize', onScroll);
 
   /* ---------- reveal ---------- */
-  const targets = document.querySelectorAll('.card, .timeline li, .panel, .stack-group, .section-head, .contact-card, .stats, .more-repos');
+  const targets = document.querySelectorAll('.card, .timeline li, .panel, .stack-group, .section-head, .contact-card, .stats, .more-repos, .about-copy, .principles li');
   const showAll = () => targets.forEach(el => el.classList.add('reveal', 'in'));
 
   if (reduce || !('IntersectionObserver' in window)) {
