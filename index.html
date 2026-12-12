@@ -90,7 +90,7 @@
           <button class="chip-btn" data-filter="automacao" aria-pressed="false">Automação</button>
         </div>
         <div class="carousel-ctrl">
-          <span class="counter" data-counter>1 / 5</span>
+          <span class="counter" data-counter>1 / 7</span>
           <button class="arrow" data-prev aria-label="Projeto anterior">←</button>
           <button class="arrow" data-next aria-label="Próximo projeto">→</button>
         </div>
@@ -103,20 +103,20 @@
             <span class="chip chip-live">em produção</span>
             <span class="year">2026</span>
           </div>
-          <h3>Copiloto de compras sobre ERP de varejo</h3>
+          <h3>CISS Copiloto de Compras</h3>
           <p>
-            Assistente que responde perguntas do setor de compras cruzando estoque, promoções e a documentação
-            interna do ERP. Um planejador decide qual especialista acionar e quando consultar mais de uma fonte —
-            com resposta citando documento e página.
+            Assistente que reúne consultas de compras sobre dados do ERP — estoque, promoções, ruptura, produtos sem
+            venda, sugestão de compra e fornecedores — por Telegram ou extensão de navegador, no lugar de
+            navegar por várias telas do ERP.
           </p>
           <ul class="decisions">
-            <li><strong>LangGraph</strong> com planejador + 3 especialistas (estoque, promoções, docs).</li>
+            <li><strong>LangGraph</strong> com planejador + especialistas (estoque, promoções, compras, documentação).</li>
             <li><strong>MCP</strong> expondo as fontes como ferramentas somente leitura — o modelo não escreve nada.</li>
-            <li><strong>Qdrant</strong> para manuais em PDF e XLSX; captura de tela do ERP como evidência.</li>
-            <li>Anexos tratados como <strong>dados não confiáveis</strong>: defesa contra prompt injection.</li>
+            <li>Resposta com <strong>fonte</strong>; anexo tratado como dado, nunca como instrução.</li>
+            <li><strong>Duas interfaces, um backend</strong>: Telegram para consulta rápida, extensão para ver o ERP.</li>
           </ul>
           <div class="card-foot">
-            <ul class="tags"><li>Python</li><li>FastAPI</li><li>LangGraph</li><li>MCP</li><li>Qdrant</li><li>Supabase</li></ul>
+            <ul class="tags"><li>Python</li><li>FastAPI</li><li>LangGraph</li><li>MCP</li><li>PostgreSQL</li><li>Telegram</li></ul>
             <a class="link" href="https://github.com/luangalvaoxD/copiloto-compras-erp" target="_blank" rel="noopener">case study <span aria-hidden="true">↗</span></a>
           </div>
         </article>
@@ -160,6 +160,49 @@
           <div class="card-foot">
             <ul class="tags"><li>n8n</li><li>Gemini</li><li>MCP</li><li>Express</li><li>PostgreSQL</li></ul>
             <a class="link" href="https://github.com/luangalvaoxD/loja-delivery-mcp" target="_blank" rel="noopener">código <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="slide" data-tags="ia dados" aria-roledescription="slide">
+          <div class="card-top">
+            <span class="chip">em uso interno</span>
+            <span class="year">2026</span>
+          </div>
+          <h3>Escala Frente de Loja</h3>
+          <p>
+            Sistema web que organiza a escala das equipes de loja: lojas, turnos e horários em um só lugar,
+            com a cobertura da equipe ao longo do dia à vista. A IA sugere folgas — e a regra de escala continua
+            determinística.
+          </p>
+          <ul class="decisions">
+            <li><strong>IA sugere, regra decide</strong>: toda sugestão passa por validação de jornada, mínimo por turno e sobreposição.</li>
+            <li>A pergunta que importa é de <strong>cobertura por faixa do dia</strong>, não "quem está escalado".</li>
+            <li>Uma fonte para todas as lojas — fim das planilhas paralelas por unidade.</li>
+          </ul>
+          <div class="card-foot">
+            <ul class="tags"><li>Vite</li><li>FastAPI</li><li>Python</li><li>Supabase</li></ul>
+            <a class="link" href="https://github.com/luangalvaoxD/escala-frente-de-loja" target="_blank" rel="noopener">case study <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="slide" data-tags="dados automacao" aria-roledescription="slide">
+          <div class="card-top">
+            <span class="chip">em produção</span>
+            <span class="year">2026</span>
+          </div>
+          <h3>Bot Telegram e relatórios de compras</h3>
+          <p>
+            Automação que transforma dados de compras e vendas em PDF — indicadores por fornecedor, comprador e
+            categoria, comparativo compra × venda e situação dos pedidos — entregue no chat da equipe.
+          </p>
+          <ul class="decisions">
+            <li><strong>Data de atualização no relatório</strong> e alerta quando a carga está atrasada: número velho sem aviso engana.</li>
+            <li>Agregação no banco, <strong>não na planilha</strong> — o mesmo número para todo mundo.</li>
+            <li>PDF como artefato: é o que circula na reunião, não um link que expira.</li>
+          </ul>
+          <div class="card-foot">
+            <ul class="tags"><li>Node.js</li><li>Python</li><li>PostgreSQL</li><li>Telegram</li><li>PDF</li></ul>
+            <a class="link" href="https://github.com/luangalvaoxD/relatorios-compras-telegram" target="_blank" rel="noopener">case study <span aria-hidden="true">↗</span></a>
           </div>
         </article>
 
