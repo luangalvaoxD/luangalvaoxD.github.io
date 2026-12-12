@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luan Galvão — Engenheiro de IA aplicada</title>
+<meta name="description" content="Agentes, RAG e MCP rodando em produção no varejo. Text-to-SQL com 96,1% de acurácia medida. Python, FastAPI, LangGraph, n8n.">
+<meta name="author" content="Luan Cardoso Barros Galvão">
+<meta name="theme-color" content="#07090d">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Luan Galvão — Engenheiro de IA aplicada">
+<meta property="og:description" content="Agentes, RAG e MCP em produção no varejo. Text-to-SQL com 96,1% de acurácia.">
+<meta property="og:image" content="og.png">
+<meta property="og:url" content="https://luangalvaoxd.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="img/luan.jpg">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#conteudo">Ir para o conteúdo</a>
+<div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+<header class="top">
+  <div class="top-inner">
+    <a class="brand" href="#top">
+      <img class="brand-avatar" src="img/luan-avatar.jpg" alt="" width="34" height="34">
+      <span class="brand-text">Luan Galvão<small>engenharia de IA aplicada</small></span>
+    </a>
+    <nav class="nav" aria-label="Seções">
+      <a href="#projetos">Projetos</a>
+      <a href="#experiencia">Experiência</a>
+      <a href="#stack">Stack</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <a class="btn btn-ghost btn-sm" href="curriculo.pdf" target="_blank" rel="noopener">Currículo <span aria-hidden="true">↗</span></a>
+  </div>
+</header>
+
+<main id="conteudo">
+
+  <section class="hero" id="top">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Arapiraca · Alagoas · remoto ou presencial</p>
+      <h1>Construo <em>agentes de IA</em> que rodam em produção — não só em demo.</h1>
+      <p class="lead">
+        Engenheiro de IA aplicada no varejo. Coloquei em operação um agente de vendas no WhatsApp,
+        um copiloto sobre o ERP da rede e uma base vetorial sincronizada para 6 lojas.
+        Meu TCC mediu, com dataset e gabarito, <strong>96,1% de acurácia de execução</strong> em Text-to-SQL.
+      </p>
+      <div class="actions">
+        <a class="btn btn-primary" href="#projetos">Ver projetos</a>
+        <a class="btn" href="https://github.com/luangalvaoxD" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+        <a class="btn" href="https://linkedin.com/in/dev-luan" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+
+    <div class="hero-photo">
+      <div class="photo-frame">
+        <img src="img/luan.jpg" alt="Retrato de Luan Galvão, de terno" width="900" height="1251">
+        <span class="badge badge-live"><span class="dot" aria-hidden="true"></span> aberto a oportunidades</span>
+        <div class="badge badge-metric">
+          <strong>96,1%</strong>
+          <span>acurácia de execução<br>em Text-to-SQL</span>
+        </div>
+      </div>
+    </div>
+
+    <dl class="stats">
+      <div><dt data-count="96.1" data-suffix="%">96,1%</dt><dd>acurácia de execução<br><span>49 de 51 · avaliação via servidor</span></dd></div>
+      <div><dt data-count="6">6</dt><dd>lojas com busca<br><span>vetorial em Qdrant</span></dd></div>
+      <div><dt data-count="3">3</dt><dd>ferramentas MCP<br><span>somente leitura em produção</span></dd></div>
+      <div><dt data-count="480" data-suffix="h">480h</dt><dd>formação em dados<br><span>SoulCode · Santander</span></dd></div>
+    </dl>
+  </section>
+
+  <section id="projetos" class="section">
+    <header class="section-head">
+      <p class="kicker">01 — Projetos</p>
+      <h2>O que eu construí e coloquei no ar</h2>
+      <p class="section-sub">Arraste para o lado, use as setas do teclado ou filtre por tipo. Cada projeto traz a decisão técnica — não só o nome da ferramenta.</p>
+    </header>
+
+    <div class="carousel" data-carousel>
+      <div class="carousel-bar">
+        <div class="filters" role="group" aria-label="Filtrar projetos">
+          <button class="chip-btn is-active" data-filter="todos" aria-pressed="true">Todos</button>
+          <button class="chip-btn" data-filter="ia" aria-pressed="false">IA &amp; LLMs</button>
+          <button class="chip-btn" data-filter="dados" aria-pressed="false">Dados</button>
+          <button class="chip-btn" data-filter="automacao" aria-pressed="false">Automação</button>
+        </div>
+        <div class="carousel-ctrl">
+          <span class="counter" data-counter>1 / 5</span>
+          <button class="arrow" data-prev aria-label="Projeto anterior">←</button>
+          <button class="arrow" data-next aria-label="Próximo projeto">→</button>
+        </div>
+      </div>
+
+      <div class="track" data-track tabindex="0" role="region" aria-roledescription="carrossel" aria-label="Projetos em destaque">
+
+        <article class="slide" data-tags="ia dados" aria-roledescription="slide">
+          <div class="card-top">
+            <span class="chip chip-live">em produção</span>
+            <span class="year">2026</span>
+          </div>
+          <h3>Copiloto de compras sobre o ERP CISS</h3>
+          <p>
+            Assistente que responde perguntas do setor de compras cruzando estoque, promoções e a documentação
+            interna do ERP. Um planejador decide qual especialista acionar e quando consultar mais de uma fonte —
+            com resposta citando documento e página.
+          </p>
+          <ul class="decisions">
+            <li><strong>LangGraph</strong> com planejador + 3 especialistas (estoque, promoções, docs).</li>
+            <li><strong>MCP</strong> expondo as fontes como ferramentas somente leitura — o modelo não escreve nada.</li>
+            <li><strong>Qdrant</strong> para manuais em PDF e XLSX; captura de tela do ERP como evidência.</li>
+            <li>Anexos tratados como <strong>dados não confiáveis</strong>: defesa contra prompt injection.</li>
+          </ul>
+          <div class="card-foot">
+            <ul class="tags"><li>Python</li><li>FastAPI</li><li>LangGraph</li><li>MCP</li><li>Qdrant</li><li>Supabase</li></ul>
+            <a class="link" href="https://github.com/luangalvaoxD/ciss-copiloto-compras" target="_blank" rel="noopener">código <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="slide" data-tags="ia dados" aria-roledescription="slide">
+          <div class="card-top">
+            <span class="chip">pesquisa aplicada</span>
+            <span class="year">2026</span>
+          </div>
+          <h3>BI conversacional com Text-to-SQL</h3>
+          <p>
+            TCC: perguntas de gestores em português viram SQL contra a base de varejo e voltam como resposta
+            no WhatsApp. Com dataset de avaliação e gabarito — não com impressão.
+          </p>
+          <ul class="decisions">
+            <li><strong>96,1%</strong> de execução correta (49/51) na avaliação via servidor: 100% em consultas simples e médias, 81,8% em avançadas.</li>
+            <li>Uma avaliação direta separada, com protocolo e conjunto distintos, registrou <strong>48,0%</strong> (24/50) — os números ficam separados no repositório, sem maquiar a diferença.</li>
+            <li>Orquestração em n8n, validação de consulta e entrega via Evolution API.</li>
+          </ul>
+          <div class="card-foot">
+            <ul class="tags"><li>Gemini 2.5</li><li>Node.js</li><li>SQLite</li><li>n8n</li></ul>
+            <a class="link" href="https://github.com/luangalvaoxD/bi-conversacional-text-to-sql" target="_blank" rel="noopener">código <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="slide" data-tags="ia automacao" aria-roledescription="slide">
+          <div class="card-top">
+            <span class="chip">projeto autoral</span>
+            <span class="year">2026</span>
+          </div>
+          <h3>Loja Delivery — agente de pedidos no WhatsApp</h3>
+          <p>
+            O cliente conversa, o agente monta o pedido. A regra de negócio fica no backend: preço e total são
+            recalculados no servidor, nunca definidos pelo modelo.
+          </p>
+          <ul class="decisions">
+            <li><strong>Servidor MCP</strong> com 3 ferramentas: consultar cardápio, criar pedido, consultar status.</li>
+            <li>Telefone vem do webhook verificado — o modelo não escolhe identidade.</li>
+            <li>API Express + PostgreSQL com preços em centavos e histórico de status.</li>
+          </ul>
+          <div class="card-foot">
+            <ul class="tags"><li>n8n</li><li>Gemini</li><li>MCP</li><li>Express</li><li>PostgreSQL</li></ul>
+            <a class="link" href="https://github.com/luangalvaoxD/loja-delivery-mcp" target="_blank" rel="noopener">código <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="slide" data-tags="automacao" aria-roledescription="slide">
+          <div class="card-top">
+            <span class="chip">projeto autoral</span>
+            <span class="year">2025—2026</span>
+          </div>
+          <h3>Bot de delivery determinístico</h3>
+          <p>
+            Nem todo problema pede LLM. Um bot em máquina de estados, sem modelo, para atendimento previsível —
+            barato, testável e sem alucinação.
+          </p>
+          <ul class="decisions">
+            <li>Python puro + SQLite, catálogo como código, mídia gerada por pipeline HTML→PNG.</li>
+            <li>Teste ponta a ponta simulando a API do WhatsApp, sem tocar em número real.</li>
+            <li>Rodando sob pm2 na instância Evolution da empresa.</li>
+          </ul>
+          <div class="card-foot">
+            <ul class="tags"><li>Python</li><li>SQLite</li><li>Evolution API</li><li>pm2</li></ul>
+            <a class="link" href="https://github.com/luangalvaoxD/moura-delivery-bot" target="_blank" rel="noopener">código <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="slide" data-tags="ia automacao" aria-roledescription="slide">
+          <div class="card-top">
+            <span class="chip">ferramenta interna</span>
+            <span class="year">2026</span>
+          </div>
+          <h3>Servidor MCP para o dia a dia</h3>
+          <p>
+            Ferramentas tipadas expostas ao meu agente de codificação: leitura de arquivos com sandbox de caminho
+            e consumo autenticado de API interna.
+          </p>
+          <ul class="decisions">
+            <li>Schemas validados com <strong>Zod</strong>; caminho resolvido e limitado a uma pasta base.</li>
+            <li>Reduziu ida e volta manual entre terminal, arquivos e API.</li>
+            <li>Uso diário como apoio ao desenvolvimento dos outros projetos.</li>
+          </ul>
+          <div class="card-foot">
+            <ul class="tags"><li>Node.js</li><li>MCP SDK</li><li>Zod</li></ul>
+            <a class="link" href="https://github.com/luangalvaoxD" target="_blank" rel="noopener">perfil <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="dots" data-dots></div>
+    </div>
+  </section>
+
+  <section id="experiencia" class="section">
+    <header class="section-head">
+      <p class="kicker">02 — Experiência</p>
+      <h2>Onde isso foi construído</h2>
+    </header>
+
+    <ol class="timeline">
+      <li>
+        <div class="tl-when">fev/2025 — atual</div>
+        <div class="tl-body">
+          <h3>Assistente de TI e Desenvolvedor de Automações e IA <span>· Rede de Supermercados São Luiz</span></h3>
+          <p>
+            Agente de vendas no WhatsApp com Gemini + PostgreSQL sobre dados de IBM DB2 em tempo real;
+            sincronização DB2 → Supabase e busca semântica com Qdrant para 6 lojas; copiloto do ERP;
+            automação de helpdesk no GLPI via WhatsApp; aplicação web de IA generativa para descrição de
+            produtos e cartazes.
+          </p>
+        </div>
+      </li>
+      <li>
+        <div class="tl-when">ago — nov/2024</div>
+        <div class="tl-body">
+          <h3>Aluno estagiário em Análise de Dados <span>· SoulCode Academy</span></h3>
+          <p>
+            Bootcamp intensivo de 480h: dashboards em Power BI e Looker Studio, tratamento com Python
+            (Pandas, PySpark) e SQL, relatórios estatísticos em equipe.
+          </p>
+        </div>
+      </li>
+      <li>
+        <div class="tl-when">abr/2023 — mar/2024</div>
+        <div class="tl-body">
+          <h3>Técnico em Informática <span>· Colégio Diocesano de Penedo</span></h3>
+          <p>Administração de sistemas educacionais, suporte a usuários, rede interna e Windows Server 2012 R2.</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <section id="stack" class="section">
+    <header class="section-head">
+      <p class="kicker">03 — Ferramentas</p>
+      <h2>Com o que eu trabalho</h2>
+      <p class="section-sub">Escolho pela restrição do problema: às vezes o certo é um LLM com RAG, às vezes é uma máquina de estados.</p>
+    </header>
+
+    <div class="stack-grid">
+      <div class="stack-group">
+        <h4>IA &amp; LLMs</h4>
+        <ul><li>OpenAI</li><li>Gemini</li><li>LangGraph</li><li>RAG</li><li>Qdrant</li><li>MCP</li><li>tool calling</li><li>Text-to-SQL</li><li>avaliação de LLM</li></ul>
+      </div>
+      <div class="stack-group">
+        <h4>Backend</h4>
+        <ul><li>Python</li><li>FastAPI</li><li>Node.js</li><li>Express</li><li>REST</li><li>webhooks</li><li>Redis</li><li>Spring Boot (básico)</li></ul>
+      </div>
+      <div class="stack-group">
+        <h4>Dados</h4>
+        <ul><li>SQL</li><li>PostgreSQL</li><li>Supabase</li><li>IBM DB2</li><li>SQLite</li><li>Pandas</li><li>PySpark</li><li>Power BI</li><li>Looker Studio</li></ul>
+      </div>
+      <div class="stack-group">
+        <h4>Automação &amp; infra</h4>
+        <ul><li>n8n (n8n102)</li><li>Evolution API</li><li>GLPI</li><li>ERP CISS</li><li>Hyper-V</li><li>Git &amp; GitHub</li><li>Docker (noções)</li></ul>
+      </div>
+    </div>
+
+    <div class="certs">
+      <h3>Formação e certificações</h3>
+      <ul>
+        <li><strong>Bacharelado em Sistemas de Informação</strong> · UFAL, 2021—2026</li>
+        <li><strong>n8n102 — Integrations: APIs &amp; Workflows</strong> · credencial oficial n8n, 2026</li>
+        <li><strong>Bootcamp Santander 2024 — Backend com Java (87h)</strong> · Spring Boot, Security, Design Patterns</li>
+        <li><strong>Bootcamp Analista de Dados (480h)</strong> · SoulCode / Martech, 2024</li>
+        <li><strong>Técnico em Informática</strong> · IFAL, 2015—2019</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contato" class="section contact">
+    <div class="contact-copy">
+      <p class="kicker">04 — Contato</p>
+      <h2>Aberto a vagas júnior e estágio em IA</h2>
+      <p class="section-sub">
+        Remoto, híbrido ou presencial. Respondo em português e leio documentação em inglês sem tradutor.
+      </p>
+    </div>
+
+    <div class="contact-card">
+      <img class="contact-photo" src="img/luan-avatar.jpg" alt="Luan Galvão" width="72" height="72">
+      <div class="contact-mail">
+        <span class="label">e-mail</span>
+        <a href="mailto:luangalvao.data@gmail.com">luangalvao.data@gmail.com</a>
+      </div>
+      <button class="copy-btn" data-copy="luangalvao.data@gmail.com" aria-label="Copiar endereço de e-mail">
+        <span class="copy-label">copiar</span>
+      </button>
+      <div class="contact-links">
+        <a class="btn" href="https://linkedin.com/in/dev-luan" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a>
+        <a class="btn" href="https://github.com/luangalvaoxD" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+        <a class="btn" href="curriculo.pdf" target="_blank" rel="noopener">Currículo <span aria-hidden="true">↓</span></a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <p>Luan Cardoso Barros Galvão · <span class="mono">Arapiraca, AL</span></p>
+  <p class="mono">feito à mão em HTML e CSS · <a href="https://github.com/luangalvaoxD/luangalvaoxD.github.io" target="_blank" rel="noopener">código deste site</a></p>
+</footer>
+
+<script src="app.js" defer></script>
+</body>
+</html>
