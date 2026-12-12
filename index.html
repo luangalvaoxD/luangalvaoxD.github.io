@@ -101,37 +101,43 @@
         <p class="kicker">01 — Como eu trabalho</p>
         <span class="head-index">sobre</span>
       </div>
-      <h2>IA onde a regra não pode falhar</h2>
+      <h2>Determinístico onde a regra é explícita, LLM onde a linguagem é a interface</h2>
     </header>
 
     <div class="about-copy">
       <p>
-        Todo sistema que construí nasceu de um processo que alguém executava à mão: abrir chamado, montar pedido,
-        cruzar estoque com promoção, fechar a escala da equipe. O trabalho é encurtar esse caminho — com um agente
-        quando o pedido é linguagem, e com automação determinística quando o pedido é regra.
+        Cada sistema começa pela natureza da pergunta. Quando a resposta depende de uma regra explícita —
+        preço, total de pedido, mínimo por turno, permissão — o caminho é determinístico: grafo no
+        <strong>LangGraph</strong> com nós nomeados e estado explícito, <strong>tool exposta em servidor MCP</strong>
+        e validação de schema na entrada e na saída. Quando a pergunta é linguagem — "como está a ruptura da loja 4?" —
+        vai para o agente: <strong>RAG</strong> sobre a base vetorial, <strong>tool calling</strong> restrito ao
+        escopo da consulta e resposta citando a fonte.
       </p>
       <p>
-        Aprendi a desconfiar de demo que funciona uma vez. Por isso construo do lado do teste: dataset com gabarito,
-        simulação da API externa, validação antes de escrever no banco. Resultado que não foi medido não entra
-        no relatório.
+        O LLM alucina, então a arquitetura parte desse fato em vez de torcer contra ele: ferramentas com escopo
+        mínimo (somente leitura no ERP), validação antes de qualquer escrita, fallback determinístico e testes nos
+        caminhos de erro. Por baixo, backend em <strong>FastAPI</strong> e <strong>Express/Node</strong>;
+        <strong>MCP</strong> como contrato de interoperabilidade entre o modelo e os sistemas; e observabilidade
+        em cada passo — log estruturado, rastreio de chamadas e latência por tool — para que a falha apareça no
+        painel, não no relatório do time.
       </p>
     </div>
 
     <ul class="principles">
       <li>
         <span class="principle-num">01</span>
-        <h3>O modelo propõe, o código decide</h3>
-        <p>Preço, total de pedido e regra de escala são calculados fora do LLM. Onde erra é caro, o modelo não tem voto.</p>
+        <h3>Fluxo determinístico quando a regra é explícita</h3>
+        <p>Preço, total, escala e permissão são calculados em código. O grafo orquestra e chama a tool; não substitui a regra.</p>
       </li>
       <li>
         <span class="principle-num">02</span>
-        <h3>Somente leitura é o padrão</h3>
-        <p>Os agentes consultam o ERP, não alteram. Escrita exige caminho explícito, revisado e testado.</p>
+        <h3>IA na camada de linguagem</h3>
+        <p>Interpretar, resumir, escolher a tool e redigir. Com RAG e fonte obrigatória — sem escrita direta no banco.</p>
       </li>
       <li>
         <span class="principle-num">03</span>
-        <h3>Se não dá para medir, não conta</h3>
-        <p>Cada entrega vem com a avaliação que a sustenta — mesmo quando o número é menor do que eu gostaria.</p>
+        <h3>Alucinação contida por contrato</h3>
+        <p>Schemas com Pydantic e Zod, escopo mínimo por ferramenta, validação antes de executar e observabilidade por passo.</p>
       </li>
     </ul>
   </section>
