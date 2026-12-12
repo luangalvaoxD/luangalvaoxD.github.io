@@ -286,6 +286,8 @@ a { color: inherit; text-decoration: none; }
   cursor: grab;
 }
 .track::-webkit-scrollbar { display: none; }
+/* espaçador final: deixa o último card alinhar à esquerda */
+.track::after { content: ""; flex: 0 0 var(--spacer, 0px); }
 .track.dragging { cursor: grabbing; scroll-snap-type: none; scroll-behavior: auto; }
 .track > .slide { cursor: auto; }
 

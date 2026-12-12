@@ -87,11 +87,25 @@
 
     const paint = () => {
       const vis = visible();
+      if (!vis.length) { counter.textContent = '0 / 0'; return; }
+
       vis.forEach((s, i) => s.setAttribute('aria-label', `${i + 1} de ${vis.length}: ${s.querySelector('h3').textContent}`));
-      const per = Math.max(1, Math.round(track.clientWidth / step()));
+
+      // Espaçador à direita: permite alinhar o ÚLTIMO card à esquerda (senão o carrossel
+      // trava antes do fim e o contador nunca chega em N / N).
+      // Usa ::after com largura em px — padding no container encolheria os cards (flex-basis em %).
+      const gap = parseFloat(getComputedStyle(track).columnGap || 16) || 16;
+      const cardW = vis[0].getBoundingClientRect().width;
+      const spacer = Math.max(0, Math.round(track.clientWidth - cardW - gap));
+      const atual = parseFloat(getComputedStyle(track).getPropertyValue('--spacer')) || 0;
+      if (Math.abs(atual - spacer) > 2) track.style.setProperty('--spacer', spacer + 'px');
+
+      const maxScroll = Math.max(0, track.scrollWidth - track.clientWidth);
+      const atEnd = track.scrollLeft >= maxScroll - 8;
+
       counter.textContent = `${Math.min(index + 1, vis.length)} / ${vis.length}`;
       prev.disabled = track.scrollLeft < 8;
-      next.disabled = track.scrollLeft + track.clientWidth >= track.scrollWidth - 8;
+      next.disabled = atEnd;
       dotsBox.querySelectorAll('button').forEach((b, i) => b.classList.toggle('is-active', i === index));
     };
 
@@ -117,7 +131,11 @@
     next.addEventListener('click', () => go(index + 1));
 
     track.addEventListener('scroll', () => {
-      index = Math.round(track.scrollLeft / step());
+      const vis = visible();
+      const maxScroll = Math.max(0, track.scrollWidth - track.clientWidth);
+      const atEnd = track.scrollLeft >= maxScroll - 8;
+      index = atEnd ? Math.max(0, vis.length - 1) : Math.round(track.scrollLeft / step());
+      index = Math.min(index, Math.max(0, vis.length - 1));
       paint();
     }, { passive: true });
 
